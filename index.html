@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>Пупкин Василий Васильевич - резюме</title>
+    <link rel="stylesheet" href="style.css" />
+    <script>
+      (function () {
+        if (
+          !("inert" in HTMLElement.prototype) ||
+          !window.PointerEvent ||
+          matchMedia("(prefers-reduced-motion: reduce)").matches
+        )
+          return;
+        try {
+          if (localStorage.getItem("resume-motion") === "off") return;
+        } catch (error) {}
+        const root = document.documentElement;
+        const style = getComputedStyle(root);
+        if (
+          innerWidth <
+            parseFloat(style.getPropertyValue("--stage-min-width")) ||
+          innerHeight < parseFloat(style.getPropertyValue("--stage-min-height"))
+        )
+          return;
+        root.classList.add("page--booting");
+        window.addEventListener("load", function () {
+          root.classList.remove("page--booting");
+        });
+      })();
+    </script>
+  </head>
+  <body>
+    <main class="resume" data-resume>
+      <section class="section" id="about" aria-labelledby="about-title">
+        <canvas class="section__background matrix" aria-hidden="true"></canvas>
+        <div class="section__content">
+          <div class="section__main">
+            <header class="section__header">
+              <span class="section__header-number" aria-hidden="true"></span>
+              <h1 class="section__header-label" id="about-title">Обо мне</h1>
+            </header>
+            <div class="section__body profile">
+              <img
+                class="profile__avatar"
+                src="ava.jpg"
+                width="200"
+                height="200"
+                alt="Фото Василия Пупкина"
+              />
+              <div class="profile__info">
+                <p class="profile__name">Пупкин Василий Васильевич</p>
+                <p>
+                  Студент
+                  <a
+                    href="http://www.penzgtu.ru"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    ><img
+                      class="profile__university-icon"
+                      src="icon.png"
+                      width="16"
+                      height="16"
+                      alt=""
+                    />
+                    ПензГТУ</a
+                  >, группа 25ИП3б.
+                </p>
+                <p>
+                  Мне интересно, как устроены программы и как с помощью кода
+                  можно показать то, что трудно представить.
+                </p>
+                <dl class="profile__facts">
+                  <div>
+                    <dt>Дата рождения</dt>
+                    <dd><time datetime="2000-01-01">1 января 2000</time></dd>
+                  </div>
+                  <div>
+                    <dt>Семейное положение</dt>
+                    <dd>Не женат</dd>
+                  </div>
+                </dl>
+                <button class="button" type="button" data-motion hidden>
+                  Убрать анимации
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="section" id="education" aria-labelledby="education-title">
+        <div class="section__content">
+          <div class="section__main">
+            <header class="section__header">
+              <span class="section__header-number" aria-hidden="true"></span>
+              <h2 class="section__header-label" id="education-title">
+                Образование
+              </h2>
+            </header>
+            <div class="section__body">
+              <ol class="timeline">
+                <li class="timeline__item">
+                  <time class="timeline__year" datetime="2019">2019</time>
+                  Поступил в Яндекс Лицей
+                </li>
+                <li class="timeline__item">
+                  <time class="timeline__year" datetime="2021">2021</time>
+                  Поступил в колледж ПензГТУ
+                </li>
+                <li class="timeline__item">
+                  <time class="timeline__year" datetime="2024">2024</time> Занял
+                  4-е место во всероссийском конкурсе «Профессионалы»
+                </li>
+                <li class="timeline__item">
+                  <time class="timeline__year" datetime="2025">2025</time>
+                  Поступил в вуз ПензГТУ, группа 25ИП3б
+                </li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section
+        class="section achievement"
+        id="achievement"
+        aria-labelledby="achievement-title"
+      >
+        <div class="section__content section__content--split">
+          <div class="section__main">
+            <header class="section__header">
+              <span class="section__header-number" aria-hidden="true"></span>
+              <h2 class="section__header-label" id="achievement-title">
+                Достижение
+              </h2>
+            </header>
+            <div class="section__body">
+              <p class="achievement__place">Калуга · 2024</p>
+              <p class="achievement__result">
+                4-е место
+                <span class="achievement__total">из 80 участников</span>
+              </p>
+              <p>
+                Межрегиональный этап чемпионата «Профессионалы», компетенция
+                «Веб-технологии».
+              </p>
+              <p>
+                Четыре модуля с ограничением по времени, включая разработку на
+                React и Django.
+              </p>
+            </div>
+          </div>
+          <div class="section__interaction">
+            <img
+              class="achievement__diploma"
+              src="diploma.jpg"
+              width="618"
+              height="800"
+              alt="Диплом конкурса «Профессионалы»"
+            />
+          </div>
+        </div>
+      </section>
+      <section class="section" id="languages" aria-labelledby="languages-title">
+        <div class="section__content">
+          <div class="section__main">
+            <header class="section__header">
+              <span class="section__header-number" aria-hidden="true"></span>
+              <h2 class="section__header-label" id="languages-title">Языки</h2>
+            </header>
+            <div class="section__body">
+              <p>Пользуюсь обоими языками в общении.</p>
+              <ul class="languages">
+                <li class="languages__item">
+                  <span class="languages__code" aria-hidden="true">EN</span
+                  ><strong>Английский</strong
+                  ><span class="languages__translation" lang="en">English</span>
+                </li>
+                <li class="languages__item">
+                  <span class="languages__code" aria-hidden="true">DE</span
+                  ><strong>Немецкий</strong
+                  ><span class="languages__translation" lang="de">Deutsch</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="section" id="interests" aria-labelledby="interests-title">
+        <div class="section__content section__content--split">
+          <div class="section__main">
+            <header class="section__header">
+              <span class="section__header-number" aria-hidden="true"></span>
+              <h2 class="section__header-label" id="interests-title">
+                Интересы
+              </h2>
+            </header>
+            <div class="section__body">
+              <p>
+                В математике мне нравится момент, когда формулу можно увидеть.
+                Тессеракт - четырёхмерный аналог куба: при вращении меняется его
+                проекция.
+              </p>
+              <p>
+                В кибербезопасности мне интересно, где программа доверяет
+                входным данным и как проверяет, что им можно доверять.
+              </p>
+            </div>
+          </div>
+          <div class="section__interaction">
+            <div class="tesseract">
+              <canvas
+                class="tesseract__canvas"
+                width="480"
+                height="480"
+                role="img"
+                aria-label="Каркас тессеракта. Поворачивайте мышью или стрелками клавиатуры"
+              ></canvas>
+              <div class="tesseract__controls">
+                <button
+                  class="button tesseract__button"
+                  type="button"
+                  aria-label="Остановить вращение"
+                  title="Остановить вращение"
+                >
+                  <svg
+                    class="tesseract__icon tesseract__icon--pause"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                  >
+                    <path d="M7 4h3v16H7zm7 0h3v16h-3z" /></svg
+                  ><svg
+                    class="tesseract__icon tesseract__icon--play"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                  >
+                    <path d="M7 4v16l13-8z" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="section" id="project" aria-labelledby="project-title">
+        <div class="section__content">
+          <div class="section__main">
+            <header class="section__header">
+              <span class="section__header-number" aria-hidden="true"></span>
+              <h2 class="section__header-label" id="project-title">
+                Об этом сайте
+              </h2>
+            </header>
+            <div class="section__body">
+              <p>
+                Я хотел, чтобы резюме можно было читать как обычную страницу, а
+                на большом экране - листать как спираль.
+              </p>
+              <p>
+                Положение карточек задают числа Фибоначчи. При отключении
+                анимаций они сразу выстраиваются в колонку.
+              </p>
+              <ul class="tags">
+                <li class="tags__item">Фибоначчи</li>
+                <li class="tags__item">Canvas 2D</li>
+                <li class="tags__item">HTML / CSS / JS</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="section" id="contacts" aria-labelledby="contacts-title">
+        <div class="section__content section__content--split">
+          <div class="section__main">
+            <header class="section__header">
+              <span class="section__header-number" aria-hidden="true"></span>
+              <h2 class="section__header-label" id="contacts-title">
+                Контакты
+              </h2>
+            </header>
+            <div class="section__body">
+              <p>
+                Буду рад обсудить учебные проекты, веб-разработку и интересные
+                задачи.
+              </p>
+              <p>Связаться со мной можно по почте или телефону:</p>
+              <address class="contacts">
+                <a
+                  class="contacts__link"
+                  href="mailto:vasya@gmail.com"
+                  aria-label="Почта: vasya@gmail.com"
+                  ><svg
+                    class="contacts__icon"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                    focusable="false"
+                  >
+                    <path
+                      d="M6 8h2v2H6zm2 2h2v2H8zm10-2h-2v2h2zm-2 2h-2v2h2zm-6 2h4v2h-4zM2 6h2v12H2zm18 0h2v12h-2zM4 4h16v2H4zm0 14h16v2H4z"
+                    /></svg
+                  >vasya@gmail.com</a
+                ><a
+                  class="contacts__link"
+                  href="tel:+78005553535"
+                  aria-label="Телефон: +7 800 555 35 35"
+                  ><svg
+                    class="contacts__icon"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                    focusable="false"
+                  >
+                    <path
+                      d="M4 1h5v2H4zm5 2h2v4H9zM7 7h2v4H7zm-3 5h2v2H4zM2 3h2v9H2zm7 8h2v2H9zm2 2h2v2h-2zm2 2h4v2h-4zm4-2h4v2h-4zm4 2h2v5h-2zM6 14h2v2H6zm2 2h2v2H8zm2 2h2v2h-2zm2 2h9v2h-9z"
+                    /></svg
+                  >+7 800 555 35 35</a
+                >
+              </address>
+            </div>
+          </div>
+          <div class="section__interaction">
+            <canvas
+              class="sunflower"
+              width="420"
+              height="420"
+              aria-hidden="true"
+            ></canvas>
+          </div>
+        </div>
+      </section>
+    </main>
+    <nav class="navigation" aria-label="Разделы резюме">
+      <div class="navigation__links" data-links></div>
+      <div class="navigation__controls">
+        <button
+          class="button"
+          type="button"
+          data-step="-1"
+          aria-label="Предыдущий раздел"
+          hidden
+        >
+          ←</button
+        ><span class="navigation__counter" aria-hidden="true"></span
+        ><button
+          class="button"
+          type="button"
+          data-step="1"
+          aria-label="Следующий раздел"
+          hidden
+        >
+          →
+        </button>
+      </div>
+      <span class="visually-hidden" role="status"></span>
+    </nav>
+    <svg class="intro" aria-hidden="true" focusable="false">
+      <path class="intro__path" />
+    </svg>
+    <canvas class="dust" aria-hidden="true"></canvas>
+    <script src="intro.js" defer></script>
+    <script src="timeline.js" defer></script>
+    <script src="tesseract.js" defer></script>
+    <script src="matrix.js" defer></script>
+    <script src="sunflower.js" defer></script>
+    <script src="dust.js" defer></script>
+    <script src="script.js" defer></script>
+  </body>
+</html>
